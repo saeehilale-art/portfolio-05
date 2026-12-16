@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 920" role="img" aria-labelledby="title desc">
+<title id="title">Illustrated portrait of Dr. Riya Kapoor</title><desc id="desc">Stylized editorial illustration of a fictional woman academic leader against a pastel background.</desc>
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#dcecf7"/><stop offset=".58" stop-color="#d9d0f0"/><stop offset="1" stop-color="#f3d5de"/></linearGradient><linearGradient id="coat" x2="1" y2="1"><stop stop-color="#59677f"/><stop offset="1" stop-color="#303746"/></linearGradient></defs>
+<rect width="700" height="920" fill="url(#bg)"/><circle cx="565" cy="170" r="88" fill="#f4e7ad" opacity=".75"/><circle cx="105" cy="700" r="125" fill="#c9dff2" opacity=".7"/><path d="M0 750Q180 655 350 760T700 730V920H0Z" fill="#c9d0f2" opacity=".5"/>
+<path d="M102 920Q125 700 238 642Q298 610 352 610Q500 606 581 750L630 920Z" fill="url(#coat)"/><path d="M255 650L350 770L451 650L414 920H285Z" fill="#fff"/><path d="M306 584H398V689Q350 735 306 689Z" fill="#bd7e69"/>
+<path d="M235 265Q235 95 359 90Q510 90 512 285L493 462Q467 590 365 612Q256 594 220 462Z" fill="#292631"/>
+<path d="M260 302Q268 187 365 179Q456 185 482 296L472 455Q455 557 365 581Q276 558 254 455Z" fill="#d99d83"/>
+<path d="M247 322Q224 180 312 123Q390 70 474 147Q527 194 506 329L478 279Q447 250 429 203Q372 259 267 264Z" fill="#292631"/>
+<path d="M254 326Q232 293 218 338Q209 387 252 403M477 324Q504 291 520 338Q530 385 480 404" fill="#d99d83"/>
+<path d="M290 365Q314 346 338 363M390 363Q418 346 442 365" stroke="#5b3e3c" stroke-width="8" fill="none" stroke-linecap="round"/>
+<ellipse cx="316" cy="390" rx="9" ry="7" fill="#303746"/><ellipse cx="415" cy="390" rx="9" ry="7" fill="#303746"/>
+<path d="M365 397L350 450Q365 463 382 451" fill="none" stroke="#b87768" stroke-width="6" stroke-linecap="round"/>
+<path d="M327 490Q364 512 402 488" stroke="#9d5e5d" stroke-width="8" fill="none" stroke-linecap="round"/>
+<path d="M272 557Q364 620 456 555L477 643Q365 700 250 643Z" fill="#d99d83"/>
+<path d="M233 300Q202 435 261 522L278 451L268 342ZM486 285Q529 415 464 527L452 438L470 330Z" fill="#292631"/>
+<circle cx="252" cy="417" r="11" fill="#f4e7ad"/><circle cx="478" cy="417" r="11" fill="#f4e7ad"/>
+<path d="M145 920Q169 757 270 695L350 783L431 695Q544 760 571 920Z" fill="url(#coat)"/><path d="M350 783L303 920H397Z" fill="#f3d5de"/><path d="M294 703L350 783L408 703" fill="none" stroke="#f4e7ad" stroke-width="5"/>
+<path d="M80 120V220M30 170H130M590 620V700M540 660H640" stroke="#fff" stroke-width="3" opacity=".55"/><text x="44" y="865" fill="#303746" font-family="Arial,sans-serif" font-size="15" letter-spacing="4" opacity=".65">MERIDIAN / LEADERSHIP</text>
+</svg>
